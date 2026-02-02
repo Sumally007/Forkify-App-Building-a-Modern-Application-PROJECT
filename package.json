@@ -1,0 +1,25 @@
+{
+  "name": "forkify-app-building-a-modern-application-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sumally007/Forkify-App-Building-a-Modern-Application-PROJECT.git"
+  },
+  "author": "ismail",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sumally007/Forkify-App-Building-a-Modern-Application-PROJECT/issues"
+  },
+  "homepage": "https://github.com/Sumally007/Forkify-App-Building-a-Modern-Application-PROJECT#readme",
+  "dependencies": {
+    "lodash-es": "^4.17.23"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
